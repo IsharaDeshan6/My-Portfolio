@@ -79,6 +79,14 @@ export const projects = [
     iconLists: ["/next.svg", "/tail.svg", "/ts.svg", "/stream.svg", "/c.svg"],
     link: "https://zoom-clone-nine-murex.vercel.app/",
   },
+  {
+    id: 2,
+    title: "ChatPDF - Chat to PDF App",
+    des: "Transform Your PDFs into Interactive Conversations Introducing Chat with PDF.",
+    img: "/chatgpt.jpeg",
+    iconLists: ["/next.svg", "/tail.svg", "/ts.svg", "/c.svg"],
+    link: "https://chat-with-pdf-gold.vercel.app/",
+  },
 
 ];
 
